@@ -1,12 +1,16 @@
 # Was Wenn Labor
 
-Was würde mit einem See passieren, wenn Eis sinken würde? Solche Fragen sind der Ausgangspunkt für meine deutschsprachigen Wissensvideos. Mein Ziel ist, einen naturwissenschaftlichen Zusammenhang in etwa 30 Sekunden so zu erklären, dass man ihn im Bild nachvollziehen kann. Für acht Themen liegen bereits Videofassungen oder Vorschauen vor.
+Warum sind Flugzeugfenster abgerundet, und was passiert, wenn eine Scheibe reißt? Solche Fragen sind der Ausgangspunkt für meine deutschsprachigen Wissensvideos. Mein Ziel ist, einen naturwissenschaftlichen Zusammenhang in etwa 30 Sekunden so zu erklären, dass man ihn im Bild nachvollziehen kann. Für acht Themen liegen bereits Videofassungen oder Vorschauen vor.
+
+## Arbeitsprobe
+
+[**Warum sind Flugzeugfenster abgerundet?**](arbeitsproben/flugzeugfenster.mp4) · 30,5 Sekunden · [MP4 direkt öffnen](https://raw.githubusercontent.com/jeremy-pietzko-ai/Was-wenn-labor/main/arbeitsproben/flugzeugfenster.mp4)
 
 ## Mein Anteil an der Produktion
 
 Ich wähle die Frage aus und nutze ChatGPT, um verschiedene Einstiege, Sprechertexte und Szenenfolgen zu entwerfen. Anhand der Vorschau entscheide ich, welche Erklärung verständlich ist, wo ein Bild fehlt und welche Szene gekürzt werden kann.
 
-Bei der Folge über sinkendes Eis habe ich die Reihenfolge der Bilder vorgegeben. Die Kamera blickt zuerst von unten auf die Eisdecke eines Sees. Erst wenn der Sprecher erklärt, warum Eis normalerweise schwimmt, wechselt das Bild zum Glas mit den Eiswürfeln. Die fachliche Grundlage für diese Szene liefert der U.S. Geological Survey. [Hintergrund zur Wasserdichte beim USGS](https://www.usgs.gov/water-science-school/science/water-density)
+Für die Folge über Flugzeugfenster habe ich den ersten Entwurf um zwei Szenen erweitern lassen. Zuerst zeigt eine Grafik den Riss in einer einzelnen Druckscheibe und die zweite Scheibe, die den Kabinendruck halten kann. Erst danach ist die gesamte Fensteröffnung frei. An diesem zweiten Fall erklärt die Folge den Druckabfall, die Sauerstoffmasken und den Notabstieg. Einen realen Fall von Fensterverlust und Druckabfall dokumentiert der [NTSB-Untersuchungsbericht zu Southwest-Flug 1380 (PDF)](https://www.ntsb.gov/investigations/AccidentReports/Reports/AAR1903.pdf).
 
 ## Was ich bei der fertigen Datei prüfe
 
