@@ -4,7 +4,7 @@ Warum sind Flugzeugfenster abgerundet, und was passiert, wenn eine Scheibe reiß
 
 ## Arbeitsprobe
 
-[**Warum sind Flugzeugfenster abgerundet?**](arbeitsproben/flugzeugfenster.mp4) · 30,5 Sekunden · [MP4 direkt öffnen](https://raw.githubusercontent.com/jeremy-pietzko-ai/Was-wenn-labor/main/arbeitsproben/flugzeugfenster.mp4)
+[**Was passiert, wenn ein Flugzeugfenster reißt?**](arbeitsproben/flugzeugfenster.mp4) · 31 Sekunden · [MP4 direkt öffnen](https://raw.githubusercontent.com/jeremy-pietzko-ai/Was-wenn-labor/main/arbeitsproben/flugzeugfenster.mp4)
 
 ## Mein Anteil an der Produktion
 
